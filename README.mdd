@@ -1,0 +1,9 @@
+# TikTok Discord Tracker
+
+A Discord bot for monitoring permitted public TikTok profile statistics.
+
+## Features
+- Follower count change alerts
+- Following count change alerts
+- Discord notifications
+- Scheduled checks
